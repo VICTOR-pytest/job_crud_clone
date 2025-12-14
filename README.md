@@ -1,26 +1,26 @@
-# README
+# JobClone
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Sistema web para cadastro e gerenciamento de vagas de emprego,
+desenvolvido com Ruby on Rails seguindo o padrão MVC.
 
-Things you may want to cover:
+## 🛠 Tecnologias Utilizadas
+- Ruby
+- Ruby on Rails
+- SQLite
+- HTML / CSS
 
-* Ruby version
+## 📚 Conceitos Aplicados
+- CRUD completo (Create, Read, Update, Delete)
+- Arquitetura MVC
+- Rotas RESTful
+- ActiveRecord (ORM)
+- Validação de dados
+- Boas práticas de organização de código
 
-* System dependencies
+## 🚀 Funcionalidades
+- Cadastro de vagas
+- Listagem de vagas
+- Edição de vagas
+- Exclusão de vagas
+- Validação de campos obrigatórios
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
-# job_crud_clone
-# job_crud_clone
